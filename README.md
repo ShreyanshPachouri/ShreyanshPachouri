@@ -42,11 +42,6 @@
 </p>
 <p align="center">
   <a href="https://leetcode.com/u/Shreyansh_Pachouri/" target="_blank">
-    <img src="https://leetcard.jacoblin.cool/Shreyansh_Pachouri?theme=dark&font=Righteous&ext=contest" alt="LeetCode Contest Stats" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://leetcode.com/u/Shreyansh_Pachouri/" target="_blank">
     <img src="https://leetcard.jacoblin.cool/Shreyansh_Pachouri?theme=dark&font=Righteous&ext=heatmap" alt="LeetCode Submission Heatmap" />
   </a>
 </p>
